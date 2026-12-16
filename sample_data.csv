@@ -1,0 +1,9 @@
+Name , Age,Email,Price,Phone
+ Alice ,30,alice@example.com,"1,000",555-0100
+Bob,25,,50,
+Alice,30,alice@example.com,"1,000",555-0100
+,,,,
+Carol,41,carol@example.com,$99.50,555-0103
+Dave,,dave@example.com,12.5,555-0104
+ Bob ,25,,50,
+Eve,28,eve@example.com,"2,500.75",555-0105
